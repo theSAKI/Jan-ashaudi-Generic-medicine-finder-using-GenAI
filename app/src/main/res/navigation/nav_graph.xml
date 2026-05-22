@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/searchFragment">
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.janaushadhi.finder.ui.search.SearchFragment"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_search"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <fragment
+        android:id="@+id/storesFragment"
+        android:name="com.janaushadhi.finder.ui.stores.StoresFragment"
+        android:label="@string/nav_stores"
+        tools:layout="@layout/fragment_stores"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <fragment
+        android:id="@+id/remindersFragment"
+        android:name="com.janaushadhi.finder.ui.reminders.RemindersFragment"
+        android:label="@string/nav_reminders"
+        tools:layout="@layout/fragment_reminders"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <fragment
+        android:id="@+id/savingsFragment"
+        android:name="com.janaushadhi.finder.ui.savings.SavingsFragment"
+        android:label="@string/nav_savings"
+        tools:layout="@layout/fragment_savings"
+        xmlns:tools="http://schemas.android.com/tools" />
+</navigation>

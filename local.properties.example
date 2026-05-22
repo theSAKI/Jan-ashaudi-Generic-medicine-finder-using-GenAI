@@ -1,0 +1,4 @@
+# Copy this file to local.properties and set the SDK path.
+# local.properties is gitignored.
+
+sdk.dir=/home/yourname/Android/Sdk

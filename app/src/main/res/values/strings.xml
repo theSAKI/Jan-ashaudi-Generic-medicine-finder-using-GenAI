@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jan-Aushadhi Finder</string>
+    <string name="app_tagline">Affordable medicine, made findable.</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_search">Search</string>
+    <string name="nav_stores">Stores</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_savings">Savings</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search a branded medicine (e.g. Crocin)</string>
+    <string name="search_empty_title">Find the generic equivalent</string>
+    <string name="search_empty_subtitle">Type a brand name to see the salt composition and the savings you can unlock at a Jan-Aushadhi Kendra.</string>
+    <string name="search_no_results">No matches found. Did you mean…?</string>
+
+    <string name="branded_label">Branded</string>
+    <string name="generic_label">Generic</string>
+    <string name="savings_label">You save</string>
+    <string name="add_to_savings">Add to savings cart</string>
+    <string name="set_reminder">Set monthly reminder</string>
+    <string name="find_at_store">Find at a Kendra</string>
+    <string name="composition">Composition</string>
+    <string name="category">Category</string>
+
+    <!-- Stores -->
+    <string name="stores_title">Jan-Aushadhi Kendras nearby</string>
+    <string name="stores_subtitle">Showing stores within 10 km</string>
+    <string name="open_now">Open now</string>
+    <string name="closed">Closed</string>
+    <string name="distance_km_format">%1$.1f km away</string>
+    <string name="map_unavailable">Map unavailable. Showing list.</string>
+    <string name="enable_location">Enable location to sort stores by distance.</string>
+    <string name="grant_location">Grant location</string>
+    <string name="request_stock">Request stock</string>
+    <string name="request_stock_dialog_title">Request stock at %1$s</string>
+    <string name="request_stock_dialog_msg">Enter the medicine you need. We will simulate a request to the store and let you know if it is in stock.</string>
+    <string name="stock_in_stock">In stock — visit before %1$s today</string>
+    <string name="stock_out_of_stock">Out of stock — try again tomorrow</string>
+    <string name="stock_partial">Limited stock — only %1$d strips left</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">Refill reminders</string>
+    <string name="reminders_empty">No reminders yet. Tap + to schedule one.</string>
+    <string name="reminder_add">Add reminder</string>
+    <string name="reminder_medicine">Medicine name</string>
+    <string name="reminder_dose">Dose (e.g. 1 tablet)</string>
+    <string name="reminder_time">Time</string>
+    <string name="reminder_day_of_month">Day of month</string>
+    <string name="reminder_save">Save reminder</string>
+    <string name="reminder_delete">Delete</string>
+    <string name="reminder_notif_title">Refill reminder</string>
+    <string name="reminder_notif_text">Time to refill %1$s — %2$s</string>
+    <string name="reminder_channel_name">Refill reminders</string>
+    <string name="reminder_channel_desc">Monthly reminders for your medicine refills</string>
+
+    <!-- Savings -->
+    <string name="savings_title">My savings cart</string>
+    <string name="savings_empty">Add medicines from Search to see how much you save by switching to generics.</string>
+    <string name="savings_total_branded">Branded total</string>
+    <string name="savings_total_generic">Generic total</string>
+    <string name="savings_total_saved">Total saved</string>
+    <string name="savings_saved_percent">%1$d%% off if you switch</string>
+    <string name="savings_share">Share my savings</string>
+    <string name="savings_clear">Clear cart</string>
+
+    <!-- Misc -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="loading">Loading…</string>
+    <string name="rupee_format">₹%1$s</string>
+</resources>
